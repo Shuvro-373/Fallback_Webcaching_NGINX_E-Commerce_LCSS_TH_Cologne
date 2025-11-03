@@ -151,6 +151,6 @@ sudo rm -rf /mnt/nginx-cache/*
 
 ## 👨‍💻 Author
 
-**Sajeeb Chandra Das - Team 05 – Large and Cloud-based Software Systems Lab, TH Cologne**
+**Shuvro Deb Ray - Team 05 – Large and Cloud-based Software Systems Lab, TH Cologne**
 
 
